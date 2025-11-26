@@ -1,4 +1,4 @@
-torch==2.0.1  # Replace with the appropriate version
+torch==2.8.0  # Replace with the appropriate version
 torchvision==0.15.2
 torchaudio==2.0.2
 -f https://download.pytorch.org/whl/cpu
